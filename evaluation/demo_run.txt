@@ -1,0 +1,314 @@
+
+=== 1. Scan original repository ===
+Repository: <temporary-demo-directory>/calculator-demo
+Python files and metadata: 4
+Documentation coverage: 1/9 (11.11%)
+MISS 'calculator.py:11:identity'
+MISS 'calculator.py:14:countdown'
+MISS 'calculator.py:20:Calculator.subtract'
+DOC  'calculator.py:23:documented'
+MISS 'calculator.py:3:add'
+MISS 'calculator.py:6:divide'
+MISS 'tests/test_calculator.py:11:CalculatorTest.test_countdown'
+MISS 'tests/test_calculator.py:5:CalculatorTest.test_add'
+MISS 'tests/test_calculator.py:8:CalculatorTest.test_divide'
+
+=== 2. Generate and verify a draft ===
+Coverage: 1/9 (11.11%) -> 9/9 (100.0%) proposed
+Steps: 9 | Passed: 9 | Rejected: 0 | LLM calls: 0
+Proposed files: 3
+--- a/README.md
++++ b/README.md
+@@ -1,3 +1,24 @@
+ # Calculator sample
+ 
+ A small synthetic repository for demonstrating documentation generation.
++
++<!-- SAFE_DOC_AGENT:BEGIN -->
++## Repository overview (generated from source)
++
++Static analysis identified 9 Python functions/methods.
++
++### Python modules
++
++- calculator.py
++- tests/test_calculator.py
++
++### Setup
++
++Run from the repository root:
++
++```sh
++python -m pip install -r requirements.txt
++```
++
++This section reports static evidence; runtime behavior was not inferred.
++<!-- SAFE_DOC_AGENT:END -->
+--- a/calculator.py
++++ b/calculator.py
+@@ -1,23 +1,70 @@
+ """A small calculator used for the live demonstration."""
+ 
+ def add(a, b):
++    """Return the result of addition.
++
++    Args:
++        a: Argument supplied to this function.
++        b: Argument supplied to this function.
++
++    Returns:
++        A value on at least one explicit return path.
++    """
+     return a + b
+ 
+ def divide(a, b):
++    """Execute divide.
++
++    Args:
++        a: Argument supplied to this function.
++        b: Argument supplied to this function.
++
++    Returns:
++        A value on at least one explicit return path.
++
++    Raises:
++        ValueError: Explicitly raised in the function body.
++    """
+     if b == 0:
+         raise ValueError("b must not be zero")
+     return a / b
+ 
+ def identity(value):
++    """Return the value argument.
++
++    Args:
++        value: Argument supplied to this function.
++
++    Returns:
++        A value on at least one explicit return path.
++    """
+     return value
+ 
+ def countdown(n):
++    """Yield values from this generator.
++
++    Args:
++        n: Argument supplied to this function.
++
++    Yields:
++        Values produced by the generator.
++    """
+     while n > 0:
+         yield n
+         n -= 1
+ 
+ class Calculator:
+     def subtract(self, a, b):
++        """Return the result of subtraction.
++
++        Args:
++            self: Argument supplied to this function.
++            a: Argument supplied to this function.
++            b: Argument supplied to this function.
++
++        Returns:
++            A value on at least one explicit return path.
++        """
+         return a - b
+ 
+ def documented(value):
+--- a/tests/test_calculator.py
++++ b/tests/test_calculator.py
+@@ -3,10 +3,34 @@
+ 
+ class CalculatorTest(unittest.TestCase):
+     def test_add(self):
++        """Execute CalculatorTest.test_add.
++
++        Args:
++            self: Argument supplied to this function.
++
++        Returns:
++            No explicit non-None return value.
++        """
+         self.assertEqual(add(2, 3), 5)
+ 
+     def test_divide(self):
++        """Execute CalculatorTest.test_divide.
++
++        Args:
++            self: Argument supplied to this function.
++
++        Returns:
++            No explicit non-None return value.
++        """
+         self.assertEqual(divide(8, 2), 4)
+ 
+     def test_countdown(self):
++        """Execute CalculatorTest.test_countdown.
++
++        Args:
++            self: Argument supplied to this function.
++
++        Returns:
++            No explicit non-None return value.
++        """
+         self.assertEqual(list(countdown(3)), [3, 2, 1])
+
+Plan saved: <temporary-demo-directory>/plan.json
+Repository was NOT modified.
+
+=== 3. Human approval (temporary demo copy) ===
+--- a/README.md
++++ b/README.md
+@@ -1,3 +1,24 @@
+ # Calculator sample
+ 
+ A small synthetic repository for demonstrating documentation generation.
++
++<!-- SAFE_DOC_AGENT:BEGIN -->
++## Repository overview (generated from source)
++
++Static analysis identified 9 Python functions/methods.
++
++### Python modules
++
++- calculator.py
++- tests/test_calculator.py
++
++### Setup
++
++Run from the repository root:
++
++```sh
++python -m pip install -r requirements.txt
++```
++
++This section reports static evidence; runtime behavior was not inferred.
++<!-- SAFE_DOC_AGENT:END -->
+--- a/calculator.py
++++ b/calculator.py
+@@ -1,23 +1,70 @@
+ """A small calculator used for the live demonstration."""
+ 
+ def add(a, b):
++    """Return the result of addition.
++
++    Args:
++        a: Argument supplied to this function.
++        b: Argument supplied to this function.
++
++    Returns:
++        A value on at least one explicit return path.
++    """
+     return a + b
+ 
+ def divide(a, b):
++    """Execute divide.
++
++    Args:
++        a: Argument supplied to this function.
++        b: Argument supplied to this function.
++
++    Returns:
++        A value on at least one explicit return path.
++
++    Raises:
++        ValueError: Explicitly raised in the function body.
++    """
+     if b == 0:
+         raise ValueError("b must not be zero")
+     return a / b
+ 
+ def identity(value):
++    """Return the value argument.
++
++    Args:
++        value: Argument supplied to this function.
++
++    Returns:
++        A value on at least one explicit return path.
++    """
+     return value
+ 
+ def countdown(n):
++    """Yield values from this generator.
++
++    Args:
++        n: Argument supplied to this function.
++
++    Yields:
++        Values produced by the generator.
++    """
+     while n > 0:
+         yield n
+         n -= 1
+ 
+ class Calculator:
+     def subtract(self, a, b):
++        """Return the result of subtraction.
++
++        Args:
++            self: Argument supplied to this function.
++            a: Argument supplied to this function.
++            b: Argument supplied to this function.
++
++        Returns:
++            A value on at least one explicit return path.
++        """
+         return a - b
+ 
+ def documented(value):
+--- a/tests/test_calculator.py
++++ b/tests/test_calculator.py
+@@ -3,10 +3,34 @@
+ 
+ class CalculatorTest(unittest.TestCase):
+     def test_add(self):
++        """Execute CalculatorTest.test_add.
++
++        Args:
++            self: Argument supplied to this function.
++
++        Returns:
++            No explicit non-None return value.
++        """
+         self.assertEqual(add(2, 3), 5)
+ 
+     def test_divide(self):
++        """Execute CalculatorTest.test_divide.
++
++        Args:
++            self: Argument supplied to this function.
++
++        Returns:
++            No explicit non-None return value.
++        """
+         self.assertEqual(divide(8, 2), 4)
+ 
+     def test_countdown(self):
++        """Execute CalculatorTest.test_countdown.
++
++        Args:
++            self: Argument supplied to this function.
++
++        Returns:
++            No explicit non-None return value.
++        """
+         self.assertEqual(list(countdown(3)), [3, 2, 1])
+
+Apply the displayed verified diff to 3 file(s)? Type APPLY: Applied 3 file(s).
+
+=== 4. Scan after decision ===
+Repository: <temporary-demo-directory>/calculator-demo
+Python files and metadata: 4
+Documentation coverage: 9/9 (100.0%)
+DOC  'calculator.py:15:divide'
+DOC  'calculator.py:32:identity'
+DOC  'calculator.py:3:add'
+DOC  'calculator.py:43:countdown'
+DOC  'calculator.py:57:Calculator.subtract'
+DOC  'calculator.py:70:documented'
+DOC  'tests/test_calculator.py:16:CalculatorTest.test_divide'
+DOC  'tests/test_calculator.py:27:CalculatorTest.test_countdown'
+DOC  'tests/test_calculator.py:5:CalculatorTest.test_add'

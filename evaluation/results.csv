@@ -1,0 +1,4 @@
+repository,files,functions,before_percent,after_proposed_percent,validator_pass_percent,steps,llm_calls,input_tokens,output_tokens,human_rating_1_to_5,invalid_accepted_verifier_off,invalid_accepted_verifier_on
+small,2,10,20.0,100.0,100.0,9,0,0,0,,9,0
+medium,10,120,25.0,100.0,100.0,91,0,0,0,,91,0
+large,25,500,20.0,100.0,100.0,401,0,0,0,,401,0

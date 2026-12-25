@@ -1,0 +1,111 @@
+{
+  "dataset_type": "synthetic fixtures",
+  "generator": "offline",
+  "coverage_after_meaning": "verified proposal, not applied",
+  "ablation_meaning": "controlled fault injection; not an empirical LLM hallucination rate",
+  "human_rating_status": "not collected; rating is intentionally null",
+  "repositories": [
+    {
+      "repository": "small",
+      "python_files": 2,
+      "coverage_before": {
+        "documented": 2,
+        "total": 10,
+        "percent": 20.0
+      },
+      "coverage_after_proposed": {
+        "documented": 10,
+        "total": 10,
+        "percent": 100.0
+      },
+      "validator_pass_rate_percent": 100.0,
+      "steps": 9,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "usage_reports": 0,
+      "human_quality_rating_1_to_5": null,
+      "proposed_files": 3,
+      "warnings": [],
+      "ablation": {
+        "controlled_suggestions": 9,
+        "invalid_suggestions": 9,
+        "invalid_accepted_without_verifier": 9,
+        "invalid_accepted_with_verifier": 0,
+        "invalid_rejected_with_verifier": 9,
+        "actual_recovery_rejections": 9,
+        "actual_recovery_verified": 9,
+        "actual_recovery_steps": 18,
+        "recovery_coverage_proposed_percent": 100.0
+      }
+    },
+    {
+      "repository": "medium",
+      "python_files": 10,
+      "coverage_before": {
+        "documented": 30,
+        "total": 120,
+        "percent": 25.0
+      },
+      "coverage_after_proposed": {
+        "documented": 120,
+        "total": 120,
+        "percent": 100.0
+      },
+      "validator_pass_rate_percent": 100.0,
+      "steps": 91,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "usage_reports": 0,
+      "human_quality_rating_1_to_5": null,
+      "proposed_files": 11,
+      "warnings": [],
+      "ablation": {
+        "controlled_suggestions": 91,
+        "invalid_suggestions": 91,
+        "invalid_accepted_without_verifier": 91,
+        "invalid_accepted_with_verifier": 0,
+        "invalid_rejected_with_verifier": 91,
+        "actual_recovery_rejections": 91,
+        "actual_recovery_verified": 91,
+        "actual_recovery_steps": 182,
+        "recovery_coverage_proposed_percent": 100.0
+      }
+    },
+    {
+      "repository": "large",
+      "python_files": 25,
+      "coverage_before": {
+        "documented": 100,
+        "total": 500,
+        "percent": 20.0
+      },
+      "coverage_after_proposed": {
+        "documented": 500,
+        "total": 500,
+        "percent": 100.0
+      },
+      "validator_pass_rate_percent": 100.0,
+      "steps": 401,
+      "llm_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "usage_reports": 0,
+      "human_quality_rating_1_to_5": null,
+      "proposed_files": 26,
+      "warnings": [],
+      "ablation": {
+        "controlled_suggestions": 401,
+        "invalid_suggestions": 401,
+        "invalid_accepted_without_verifier": 401,
+        "invalid_accepted_with_verifier": 0,
+        "invalid_rejected_with_verifier": 401,
+        "actual_recovery_rejections": 401,
+        "actual_recovery_verified": 401,
+        "actual_recovery_steps": 802,
+        "recovery_coverage_proposed_percent": 100.0
+      }
+    }
+  ]
+}

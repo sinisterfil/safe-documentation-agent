@@ -1,0 +1,23 @@
+test_approval_declined (test_agent.AgentTests.test_approval_declined) ... ok
+test_existing_readme_preserved (test_agent.AgentTests.test_existing_readme_preserved) ... ok
+test_inline_unsupported_is_explicitly_skipped (test_agent.AgentTests.test_inline_unsupported_is_explicitly_skipped) ... ok
+test_malformed_code_skipped (test_agent.AgentTests.test_malformed_code_skipped) ... ok
+test_nested_decorators_async_and_arguments (test_agent.AgentTests.test_nested_decorators_async_and_arguments) ... ok
+test_outdated_plan_rejected (test_agent.AgentTests.test_outdated_plan_rejected) ... ok
+test_path_traversal (test_agent.AgentTests.test_path_traversal) ... ok
+test_plan_cannot_be_saved_inside_repository (test_agent.AgentTests.test_plan_cannot_be_saved_inside_repository) ... ok
+test_readme_symlink (test_agent.AgentTests.test_readme_symlink) ... ok
+test_reject_hallucinations (test_agent.AgentTests.test_reject_hallucinations) ... ok
+test_retry_fallback (test_agent.AgentTests.test_retry_fallback) ... ok
+test_sandbox_command_restrictions (test_agent.AgentTests.test_sandbox_command_restrictions) ... ok
+test_scan_and_no_execution (test_agent.AgentTests.test_scan_and_no_execution) ... ok
+test_step_budget (test_agent.AgentTests.test_step_budget) ... ok
+test_symlink_and_hardlink (test_agent.AgentTests.test_symlink_and_hardlink) ... ok
+test_tampered_diff_and_candidate_rejected (test_agent.AgentTests.test_tampered_diff_and_candidate_rejected) ... ok
+test_verified_apply_preserves_behavior_and_existing_doc (test_agent.AgentTests.test_verified_apply_preserves_behavior_and_existing_doc) ... ok
+test_windows_line_endings_preserved (test_agent.AgentTests.test_windows_line_endings_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.072s
+
+OK
